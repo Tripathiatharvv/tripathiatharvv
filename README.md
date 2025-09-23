@@ -1,7 +1,7 @@
 # Hello, I'm Atharv Tripathi
 <a href="https://linkedin.com/in/atharvtripathi"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a second-year computer science engineering student at VIT, holding the Google Cybersecurity Professional Certificate. I am currently working on projects, learning Governance, Risk, and Compliance (GRC), and exploring advanced cybersecurity topics. My goal is to land a role as a SOC Analyst, where I can apply my skills and grow in the cybersecurity field.
+I am a third-year computer science engineering student at VIT, holding the Google Cybersecurity Professional Certificate. I am currently working on projects, learning Governance, Risk, and Compliance (GRC), and exploring advanced cybersecurity topics. My goal is to land a role as a SOC Analyst, where I can apply my skills and grow in the cybersecurity field.
 
 ## Objective
 My journey in computer science began at an early age, sparking a deep passion for problem-solving and exploration. At just 12 years old, in 2017, I hacked my first Wi-Fi network by exploiting the WPS setup, igniting my curiosity about cybersecurity. Over the years, this interest has grown into a focused ambition. I am now eager to transition fully into the field of cybersecurity, aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst, where I can leverage my skills and continue expanding my expertise.
