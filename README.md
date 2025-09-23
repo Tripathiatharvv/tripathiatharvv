@@ -7,7 +7,7 @@ I am a second-year computer science engineering student at VIT, holding the Goog
 My journey in computer science began at an early age, sparking a deep passion for problem-solving and exploration. At just 12 years old, in 2017, I hacked my first Wi-Fi network by exploiting the WPS setup, igniting my curiosity about cybersecurity. Over the years, this interest has grown into a focused ambition. I am now eager to transition fully into the field of cybersecurity, aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst, where I can leverage my skills and continue expanding my expertise.
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
@@ -19,7 +19,6 @@ My journey in computer science began at an early age, sparking a deep passion fo
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab|
 
 ## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
 ### Network
 <div>
@@ -43,7 +42,7 @@ My journey in computer science began at an early age, sparking a deep passion fo
 </div>
 
 ## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+
 <div>
 <a href="https://www.coursera.org/professional-certificates/google-cybersecurity" target="_blank">
   <img src="https://img.shields.io/badge/-Google_Cybersecurity_Certificate-4285F4?style=for-the-badge&logo=Google&logoColor=white" />
