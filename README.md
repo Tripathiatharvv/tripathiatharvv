@@ -181,25 +181,21 @@ I keep hands-on lab notes and deeper technical write-ups separate so that the le
 
 ---
 
+
 <h2 align="left">06 &nbsp; / &nbsp; GITHUB ACTIVITY</h2>
 
 <p><sub>PUBLIC REPOSITORY METRICS</sub></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tripathiatharvv/tripathiatharvv/main/profile/stats.svg" width="100%" alt="GitHub profile metrics: public repositories, stars, followers and gists" />
-</p>
+![GitHub profile metrics](./profile/stats.svg?v=3)
 
 <p><sub>CONTRIBUTION STREAK</sub></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tripathiatharvv/tripathiatharvv/main/profile/streak.svg" width="100%" alt="GitHub contribution streak" />
-</p>
+![GitHub contribution streak](./profile/streak.svg?v=3)
 
 <p><sub>CONTRIBUTION ACTIVITY</sub></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tripathiatharvv/tripathiatharvv/main/profile/contribution-snake.svg" width="100%" alt="Animated GitHub contribution activity" />
-</p>
+![GitHub contribution snake](./profile/contribution-snake.svg?v=3)
+
 
 ---
 
