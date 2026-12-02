@@ -1,3 +1,4 @@
+
 <!-- ATHARV TRIPATHI | APPLICATION SECURITY -->
 
 <p align="center">
@@ -186,7 +187,7 @@ I keep hands-on lab notes and deeper technical write-ups separate so that the le
 <p><sub>PUBLIC REPOSITORY METRICS</sub></p>
 
 <p align="center">
-  <img src="./profile/stats.svg" width="100%" alt="GitHub profile metrics: public repositories, stars, followers and gists" />
+  <img src="./profile/stats.svg" width="100%" alt="GitHub profile metrics" />
 </p>
 
 <p><sub>CONTRIBUTION STREAK</sub></p>
