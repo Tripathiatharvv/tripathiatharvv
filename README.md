@@ -1,26 +1,19 @@
-\<!--
-&#x20; ATHARV TRIPATHI | GITHUB PROFILE
-&#x20; Keep assets/header.svg in the repository.
-\-->
+![Atharv Tripathi | Application Security](./assets/header.svg)
 
-\<div align="center">
-&#x20; \<img src="./assets/header.svg" width="100%" alt="Atharv Tripathi | Application Security" />
+# ATHARV TRIPATHI
 
-&#x20; \<br />
+**Final-year Computer Science Engineering student · VIT Bhopal University**
 
-&#x20; \<p>     \<strong>APPLICATION SECURITY\</strong>     \&nbsp; / \&nbsp;     \<strong>WEB SECURITY\</strong>     \&nbsp; / \&nbsp;     \<strong>SECURE DEVELOPMENT\</strong>   \</p>
+Application Security | Web Security | Secure Development
 
-\<a href="[https://github.com/Tripathiatharvv/security-labs](https://github.com/Tripathiatharvv/security-labs)">Security Labs\</a>
-  ·  
-\<a href="[https://github.com/Tripathiatharvv/appsec-writeups](https://github.com/Tripathiatharvv/appsec-writeups)">AppSec Write-ups\</a>
-  ·  
-\<a href="[https://www.linkedin.com/in/atharvtripathi/](https://www.linkedin.com/in/atharvtripathi/)">LinkedIn\</a>
-
-\</div>
+[GitHub](https://github.com/Tripathiatharvv) ·
+[Security Labs](https://github.com/Tripathiatharvv/security-labs) ·
+[AppSec Write-ups](https://github.com/Tripathiatharvv/appsec-writeups) ·
+[LinkedIn](https://www.linkedin.com/in/atharvtripathi/)
 
 ---
 
-## About
+## ABOUT
 
 I'm a final-year Computer Science Engineering student at **VIT Bhopal University**, working towards a career in **Application Security**.
 
@@ -34,92 +27,54 @@ I believe understanding how something breaks is an important part of learning ho
 
 ---
 
-## Areas of Focus
+## AREAS OF FOCUS
 
-\<table> \<tr> \<td width="50%" valign="top">
+| Web Application Security | API & Access Control Security |
+|:---|:---|
+| Cross-Site Scripting (XSS) | Broken Object Level Authorization (BOLA) |
+| SQL Injection (SQLi) | Broken Function Level Authorization (BFLA) |
+| Server-Side Request Forgery (SSRF) | Authentication vulnerabilities |
+| Cross-Site Request Forgery (CSRF) | Session management |
+| File upload vulnerabilities | Authorization testing |
+| Security misconfigurations | Privilege escalation |
 
-### Web Application Security
+| Security Testing | Secure Development |
+|:---|:---|
+| Reconnaissance & enumeration | Secure coding practices |
+| HTTP request/response analysis | Input validation |
+| Vulnerability assessment | Output encoding |
+| Manual penetration testing | Content Security Policy (CSP) |
+| Exploit validation | Application security testing |
+| Security testing methodology | Security-focused development |
 
-- OWASP Top 10 (2025)
-- Cross-Site Scripting (XSS)
-- SQL Injection (SQLi)
-- Server-Side Request Forgery (SSRF)
-- Cross-Site Request Forgery (CSRF)
-- File upload vulnerabilities
-- Security misconfigurations
-
-\</td>
-\<td width="50%" valign="top">
-
-### API & Access Control Security
-
-- OWASP API Security Top 10
-- Broken Object Level Authorization (BOLA)
-- Broken Function Level Authorization (BFLA)
-- Authentication vulnerabilities
-- Session management
-- Privilege escalation
-- Authorization testing
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### Security Testing
-
-- Reconnaissance & enumeration
-- HTTP request/response analysis
-- Vulnerability assessment
-- Manual penetration testing
-- Exploit validation
-- Security testing methodology
-
-\</td>
-\<td width="50%" valign="top">
-
-### Secure Development
-
-- Secure coding practices
-- Application security testing
-- Input validation & output encoding
-- Client-side security
-- Content Security Policy (CSP)
-- Security-focused development
-
-\</td>
-\</tr>
-\</table>
+I use the **OWASP Top 10 (2025)** and **OWASP API Security Top 10 (2023)** as references while learning and testing common application and API security risks.
 
 ---
 
-## Selected Work
+## SELECTED WORK
 
-\<div align="center">
-&#x20; \<sub>HANDS-ON PRACTICE \&nbsp; / \&nbsp; TECHNICAL RESEARCH\</sub>
-\</div>
+### 01 — Security Labs
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+**[github.com/Tripathiatharvv/security-labs ↗](https://github.com/Tripathiatharvv/security-labs)**
 
-### 01 / Security Labs
+My hands-on cybersecurity learning repository.
 
-[**security-labs ↗**](https://github.com/Tripathiatharvv/security-labs)
+What you'll find here:
 
-A record of my hands-on cybersecurity learning.
+- PortSwigger Web Security Academy labs
+- XSS, SQL Injection, SSRF and CSRF
+- Authentication and access control testing
+- API security exercises
+- Network security and enumeration
+- Payloads, screenshots and testing methodology
 
-- PortSwigger Web Security Academy
-- XSS, SQLi, SSRF and CSRF
-- Authentication & access control
-- API security testing
-- Network security exercises
-- Payloads, screenshots and methodology
+### 02 — AppSec Write-ups
 
-\</td> \<td width="50%" valign="top">
+**[github.com/Tripathiatharvv/appsec-writeups ↗](https://github.com/Tripathiatharvv/appsec-writeups)**
 
-### 02 / AppSec Research
+A collection of structured application security investigations and technical write-ups.
 
-[**appsec-writeups ↗**](https://github.com/Tripathiatharvv/appsec-writeups)
-
-More structured technical write-ups and application security investigations.
+The focus is on:
 
 - Vulnerability analysis
 - Exploitation methodology
@@ -128,57 +83,40 @@ More structured technical write-ups and application security investigations.
 - Impact and remediation
 - Security research documentation
 
-\</td>
-\</tr>
-\</table>
-
-I keep hands-on lab notes and deeper technical write-ups separate so that the learning process and the research itself remain easy to follow.
+I keep hands-on lab notes and detailed technical write-ups separate so the learning process and the research itself remain easy to follow.
 
 ---
 
-## Technical Stack
+## TECHNICAL STACK
 
-\<div align="center">
+**Application Security & Testing**
 
-**SECURITY & TESTING**
+`Burp Suite Community` · `OWASP ZAP` · `Nmap` · `Ncat` · `Wireshark` · `tcpdump`
 
-`Burp Suite Community`   `OWASP ZAP`   `Nmap`   `Ncat`   `Wireshark`   `tcpdump`
+**Systems & Environments**
 
-**SYSTEMS & ENVIRONMENTS**
+`Linux` · `Kali Linux` · `Docker` · `Metasploit`
 
-`Linux`   `Kali Linux`   `Docker`   `Metasploit`
+**Development**
 
-**DEVELOPMENT**
-
-`JavaScript`   `Python`   `React`   `Next.js`   `Supabase`   `Git`
-
-\</div>
+`JavaScript` · `Python` · `React` · `Next.js` · `Supabase` · `Git` · `GitHub`
 
 ---
 
-## Certifications
+## CERTIFICATIONS
 
-\<table> \<tr> \<td width="50%" valign="top">
-
-**COMPLETED**
+**Completed**
 
 - Google Cybersecurity Professional Certificate
 - Google IT Support Professional Certificate
 
-\</td>
-\<td width="50%" valign="top">
+**Currently Preparing**
 
-**CURRENTLY PREPARING**
-
-- Certified Ethical Hacker (CEH)
-
-\</td>
-\</tr>
-\</table>
+- Certified Ethical Hacker (CEH) — preparing to appear for the examination.
 
 ---
 
-## Currently Learning
+## CURRENTLY LEARNING
 
 - Advanced web application vulnerabilities through PortSwigger labs.
 - API security and authorization testing.
@@ -187,25 +125,22 @@ I keep hands-on lab notes and deeper technical write-ups separate so that the le
 
 ---
 
-## References
+## REFERENCES
 
-- [OWASP Top 10 — 2025](https://owasp.org/Top10/2025/)
-- [OWASP API Security Top 10 — 2023](https://owasp.org/API-Security/)
+- [OWASP Top 10 — 2025](https://top10.owasp.org/)
+- [OWASP API Security Top 10](https://owasp.org/API-Security/)
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 
 ---
 
-\<div align="center">
+## LET'S CONNECT
 
-### Let's connect.
+- [GitHub](https://github.com/Tripathiatharvv)
+- [LinkedIn](https://www.linkedin.com/in/atharvtripathi/)
 
-\<a href="[https://github.com/Tripathiatharvv](https://github.com/Tripathiatharvv)">GitHub\</a>
-  /  
-\<a href="[https://www.linkedin.com/in/atharvtripathi/](https://www.linkedin.com/in/atharvtripathi/)">LinkedIn\</a>
+---
 
-\<br />\<br />
-
-\<sub>Learning by testing. Improving by understanding. Building with security in mind.\</sub>
-
-\</div>
+<p align="center">
+  Learning by testing. Improving by understanding. Building with security in mind.
+</p>
