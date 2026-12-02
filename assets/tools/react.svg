@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="React icon">
+<title>React</title>
+<rect x="1" y="1" width="46" height="46" rx="11" fill="#0D1422" stroke="#26364F"/>
+<g fill="#61DAFB" stroke="#61DAFB" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="24" rx="17" ry="7" fill="none" stroke="#61DAFB" stroke-width="2.5"/><ellipse cx="24" cy="24" rx="17" ry="7" transform="rotate(60 24 24)" fill="none" stroke="#61DAFB" stroke-width="2.5"/><ellipse cx="24" cy="24" rx="17" ry="7" transform="rotate(120 24 24)" fill="none" stroke="#61DAFB" stroke-width="2.5"/><circle cx="24" cy="24" r="3.5" fill="#61DAFB"/></g>
+</svg>

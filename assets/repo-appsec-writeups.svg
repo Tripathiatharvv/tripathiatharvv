@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<title id="t">AppSec Write-ups</title><desc id="d">A dark navy research panel with a document and analysis motif.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#16233C"/></linearGradient><linearGradient id="a"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="208" rx="17" fill="url(#b)" stroke="#29466E" stroke-width="2"/>
+<path d="M2 18Q2 2 18 2H1182Q1198 2 1198 18" fill="none" stroke="url(#a)" stroke-width="3"/>
+<text x="48" y="60" fill="#7DD3FC" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="3">REPOSITORY 02</text>
+<text x="48" y="119" fill="#F8FAFC" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700" letter-spacing="1">APPSEC WRITE-UPS</text>
+<text x="50" y="158" fill="#A9B8CE" font-family="Arial,Helvetica,sans-serif" font-size="19">Vulnerability analysis  /  Research  /  Remediation</text>
+<g transform="translate(960 37)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h105l35 35v105H0Z" fill="#080E19" stroke="#36577F" stroke-width="2"/><path d="M105 0v35h35" stroke="#36577F" stroke-width="2"/><path d="M24 57h80M24 75h80M24 93h55" stroke="#7DD3FC" stroke-width="4" opacity=".8"/><path d="M24 116h39" stroke="#2563EB" stroke-width="4"/></g>
+</svg>

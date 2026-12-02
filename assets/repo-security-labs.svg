@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<title id="t">Security Labs</title><desc id="d">A dark navy repository panel with a terminal motif.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#142746"/></linearGradient><linearGradient id="a"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="208" rx="17" fill="url(#b)" stroke="#29466E" stroke-width="2"/>
+<path d="M2 18Q2 2 18 2H1182Q1198 2 1198 18" fill="none" stroke="url(#a)" stroke-width="3"/>
+<text x="48" y="60" fill="#7DD3FC" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="3">REPOSITORY 01</text>
+<text x="48" y="119" fill="#F8FAFC" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700" letter-spacing="1">SECURITY LABS</text>
+<text x="50" y="158" fill="#A9B8CE" font-family="Arial,Helvetica,sans-serif" font-size="19">Hands-on practice  /  Testing notes  /  Technical learning</text>
+<g transform="translate(910 48)"><rect width="230" height="118" rx="10" fill="#080E19" stroke="#36577F"/><path d="M0 29H230" stroke="#36577F"/><circle cx="18" cy="15" r="4" fill="#60A5FA"/><circle cx="34" cy="15" r="4" fill="#334155"/><circle cx="50" cy="15" r="4" fill="#334155"/><path d="M24 54l13 10-13 10M47 74h43" fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="90" width="105" height="4" rx="2" fill="#2563EB" opacity=".65"/></g>
+</svg>

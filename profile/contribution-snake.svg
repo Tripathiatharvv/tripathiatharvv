@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 120" width="960" height="120">
+<rect width="960" height="120" rx="14" fill="#0B1220" stroke="#24344D"/>
+<text x="32" y="48" fill="#93C5FD" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">CONTRIBUTION ACTIVITY</text>
+<text x="32" y="80" fill="#94A3B8" font-family="Arial,sans-serif" font-size="14">The contribution animation will appear after the first workflow run.</text>
+</svg>
