@@ -1,100 +1,107 @@
-# Hey, I'm Atharv 👋
+<p align="center">
+  <img src="./assets/profile-banner.gif" alt="Atharv Tripathi — Application Security" width="100%" />
+</p>
 
-### Computer Science Student | Application Security | Full-Stack Developer
+<p align="center">
+  <a href="https://github.com/Tripathiatharvv">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Tripathiatharvv/security-labs">Security Labs</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Tripathiatharvv/appsec-writeups">AppSec Write-ups</a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=2A67EC&center=false&vCenter=true&width=650&lines=Exploring+Application+Security;Learning+how+web+vulnerabilities+work;Building+and+securing+applications;Always+curious%2C+always+learning" alt="Typing animation" />
+<h1 align="center">Atharv Tripathi</h1>
 
-I'm a third-year Computer Science Engineering student at **VIT Bhopal University**, interested in application security, web technologies, and understanding how software can be made more secure.
-
-My interest in cybersecurity started back in 2017, when I explored Wi-Fi security and discovered a WPS vulnerability. That experience got me curious about how systems work and, more importantly, how they can be exploited.
-
-Since then, I've completed the **Google Cybersecurity Professional Certificate** and **Google IT Support Professional Certificate**. I'm now focusing on Application Security through hands-on labs, independent research, and development projects.
-
-I believe the best way to understand security is to get hands-on, investigate vulnerabilities, document the process, and understand how to prevent them.
-
----
-
-## What I'm currently focused on
-
-- **Web Application Security** and the OWASP Top 10.
-- Cross-Site Scripting (XSS): Reflected, Stored and DOM-based XSS.
-- SQL Injection (SQLi) and injection vulnerabilities.
-- Authentication and access control vulnerabilities.
-- API Security and common web application attack surfaces.
-- Vulnerability assessment and penetration testing fundamentals.
-- Secure coding practices and application security testing.
-- Learning Governance, Risk and Compliance (GRC).
-
-## Security Work & Write-ups
-
-I maintain separate repositories for hands-on practice and more structured technical write-ups.
-
-### [Security Labs](https://github.com/Tripathiatharvv/security-labs)
-
-My hands-on learning repository. I document security labs, testing approaches, payloads, screenshots, findings, and lessons learned across different platforms.
-
-### [AppSec Write-ups](https://github.com/Tripathiatharvv/appsec-writeups)
-
-A collection of more detailed application security research, vulnerability analysis, technical breakdowns, and security findings.
-
-I regularly work through **PortSwigger Web Security Academy** labs to strengthen my understanding of real-world web vulnerabilities.
+<p align="center">
+  <strong>Final-year Computer Science Engineering student at VIT Bhopal University</strong><br />
+  Application Security · Web Security · Secure Development
+</p>
 
 ---
 
-## Technical Skills & Tools
+## About
 
-**Application Security & Web Security**
+I'm a final-year Computer Science Engineering student at **VIT Bhopal University**, working towards a career in **Application Security**.
 
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+I'm interested in how applications handle input, identity, permissions, APIs and sensitive data — and what happens when those controls fail. I work across development and security so I can understand both how applications are built and how they can be tested.
 
-**Development & Technologies**
+My interest in cybersecurity started in 2017, when exploring Wi-Fi security introduced me to weaknesses in WPS configurations. That early curiosity grew into a more structured interest in web application security, vulnerability analysis and secure development.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+These days, most of my hands-on learning is centred on web security labs, documenting what I find, and understanding the root cause and remediation behind each vulnerability.
 
----
+## Application Security
 
-## Certifications & Learning
+| Area | Topics I'm working with |
+|---|---|
+| **Web application security** | Cross-Site Scripting (reflected, stored and DOM-based XSS), SQL Injection, SSRF, CSRF, file upload vulnerabilities, security misconfiguration |
+| **Authentication & authorization** | Broken authentication, session handling, access control, privilege boundaries and authorization testing |
+| **API security** | Broken Object Level Authorization (BOLA), Broken Function Level Authorization (BFLA), mass assignment, object/property-level authorization and API authentication |
+| **Client-side security** | DOM-based vulnerabilities, browser security, Content Security Policy (CSP) and prototype pollution |
+| **Security testing** | Reconnaissance, enumeration, vulnerability validation, HTTP analysis and documenting findings |
+| **Governance, Risk & Compliance** | Learning GRC fundamentals and how security controls connect to risk management |
+
+I use the **[OWASP Top 10 (2025)](https://owasp.org/projects/top-ten/)** and **[OWASP API Security Top 10 (2023)](https://owasp.org/API-Security/)** as reference material while studying common application and API security risks.
+
+## Selected Security Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Tripathiatharvv/security-labs">security-labs</a></h3>
+      <p>Hands-on lab notes and practical exercises across application security, offensive security and network security.</p>
+      <p><strong>Includes:</strong> PortSwigger labs, XSS, SQLi, SSRF, CSRF, authentication, access control, API security, reconnaissance and enumeration.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Tripathiatharvv/appsec-writeups">appsec-writeups</a></h3>
+      <p>More structured application security investigations, technical breakdowns and vulnerability write-ups.</p>
+      <p><strong>Focus:</strong> vulnerability identification, exploitation methodology, root-cause analysis, impact and remediation.</p>
+    </td>
+  </tr>
+</table>
+
+My lab notes capture the process of learning and testing. The write-ups repository is where I keep more focused technical explanations and investigations.
+
+## Tools & Technologies
+
+**Application security and testing**  
+`Burp Suite Community` · `OWASP ZAP` · `Nmap` · `Ncat` · `Wireshark` · `tcpdump`
+
+**Lab and system environments**  
+`Kali Linux` · `Linux` · `Metasploit` · `Docker`
+
+**Development**  
+`JavaScript` · `Python` · `React` · `Next.js` · `Supabase` · `Git` · `GitHub`
+
+## Certifications & Current Learning
 
 **Completed**
 
 - Google Cybersecurity Professional Certificate
 - Google IT Support Professional Certificate
 
-**Upcoming**
+**In progress**
 
-- Certified Ethical Hacker (CEH) — Preparing to appear for the certification.
+- Certified Ethical Hacker (CEH) — preparing to appear for the examination
+- Application Security — continued hands-on work with web and API vulnerabilities
+- Governance, Risk & Compliance fundamentals
+
+## Learning Resources
+
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — web security learning paths and practical labs
+- [OWASP Top 10](https://owasp.org/projects/top-ten/) — current web application security risk standard
+- [OWASP API Security Top 10](https://owasp.org/API-Security/) — common API security risks
+
+## Connect
+
+- **GitHub:** [@Tripathiatharvv](https://github.com/Tripathiatharvv)
+- **Repositories:** [All public repositories](https://github.com/Tripathiatharvv?tab=repositories)
 
 ---
 
-## GitHub Activity
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tripathiatharvv&show_icons=true&theme=transparent&hide_border=true&title_color=2A67EC&icon_color=2A67EC" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tripathiatharvv&layout=compact&theme=transparent&hide_border=true&title_color=2A67EC" height="165" />
+  <sub>Learning by testing. Improving by understanding. Building with security in mind.</sub>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Tripathiatharvv&theme=transparent&hide_border=true&ring=2A67EC&fire=2A67EC&currStreakLabel=2A67EC" />
-</p>
-
----
-
-## Connect with me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tripathiatharvv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharvtripathi/)
-
----
-
-<p align="center">
-  <i>Learning how applications break, so I can help build them better.</i>
+  <sub>All security testing documented here is performed in authorized labs, CTFs or environments where permission has been granted.</sub>
 </p>
