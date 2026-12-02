@@ -1,0 +1,78 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B14"/>
+      <stop offset="55%" stop-color="#10182B"/>
+      <stop offset="100%" stop-color="#080B14"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+
+  <ellipse cx="970" cy="90" rx="300" ry="190" fill="url(#glow)">
+    <animate attributeName="cx" values="930;1010;930" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g stroke="#334155" stroke-opacity=".25" stroke-width="1">
+    <path d="M0 60H1200 M0 120H1200 M0 180H1200 M0 240H1200"/>
+    <path d="M100 0V300 M200 0V300 M300 0V300 M400 0V300 M500 0V300 M600 0V300 M700 0V300 M800 0V300 M900 0V300 M1000 0V300 M1100 0V300"/>
+  </g>
+
+  <rect x="65" y="60" width="42" height="3" rx="2" fill="url(#accent)"/>
+
+  <text x="65" y="125" fill="#F8FAFC"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="48" font-weight="700" letter-spacing="-1">
+    ATHARV TRIPATHI
+  </text>
+
+  <text x="67" y="164" fill="#93C5FD"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" letter-spacing="3">
+    APPLICATION SECURITY
+  </text>
+
+  <text x="67" y="205" fill="#94A3B8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="15">
+    Understanding vulnerabilities. Building more secure applications.
+  </text>
+
+  <rect x="67" y="235" width="1066" height="1" fill="#334155" opacity=".7"/>
+
+  <rect x="67" y="234" width="120" height="2" rx="1" fill="url(#accent)">
+    <animate attributeName="x" values="67;1013;67" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <g fill="#60A5FA">
+    <circle cx="1080" cy="72" r="3">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="102" r="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1045" cy="125" r="2">
+      <animate attributeName="opacity" values=".2;.9;.2" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="67" y="267" fill="#64748B"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="11" letter-spacing="2">
+    WEB SECURITY  /  API SECURITY  /  SECURE DEVELOPMENT
+  </text>
+</svg>
