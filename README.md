@@ -51,15 +51,15 @@ I believe understanding how something breaks is an important part of learning ho
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>API & Access Control</h3>
+      <h3>API &amp; Access Control Security</h3>
       <ul>
         <li>OWASP API Security Top 10</li>
-        <li>Broken Object Level Authorization (BOLA)</li>
+        <li>Broken Object Level Authorization (BOLA / IDOR)</li>
         <li>Broken Function Level Authorization (BFLA)</li>
         <li>Authentication vulnerabilities</li>
         <li>Session management</li>
-        <li>Authorization testing</li>
         <li>Privilege escalation</li>
+        <li>Authorization testing</li>
       </ul>
     </td>
   </tr>
@@ -67,7 +67,7 @@ I believe understanding how something breaks is an important part of learning ho
     <td width="50%" valign="top">
       <h3>Security Testing</h3>
       <ul>
-        <li>Reconnaissance & enumeration</li>
+        <li>Reconnaissance &amp; enumeration</li>
         <li>HTTP request/response analysis</li>
         <li>Vulnerability assessment</li>
         <li>Manual penetration testing</li>
@@ -79,11 +79,11 @@ I believe understanding how something breaks is an important part of learning ho
       <h3>Secure Development</h3>
       <ul>
         <li>Secure coding practices</li>
-        <li>Input validation</li>
-        <li>Output encoding</li>
+        <li>Application security testing</li>
+        <li>Input validation &amp; output encoding</li>
         <li>Client-side security</li>
         <li>Content Security Policy (CSP)</li>
-        <li>Application security testing</li>
+        <li>Security-focused development</li>
       </ul>
     </td>
   </tr>
@@ -93,146 +93,149 @@ I believe understanding how something breaks is an important part of learning ho
 
 <h2 align="left">03 &nbsp; / &nbsp; SELECTED WORK</h2>
 
-<p><sub>HANDS-ON PRACTICE &nbsp; / &nbsp; TECHNICAL DOCUMENTATION</sub></p>
+<p align="center"><sub>HANDS-ON PRACTICE &nbsp; / &nbsp; TECHNICAL RESEARCH</sub></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><sub>REPOSITORY 01</sub></p>
-      <h3>
-        <a href="https://github.com/Tripathiatharvv/security-labs">Security Labs ↗</a>
-      </h3>
-      <p>
-        My hands-on cybersecurity learning repository.
-        Practical exercises, testing methodology, screenshots,
-        payloads and technical notes.
-      </p>
-      <p><strong>Coverage</strong></p>
-      <ul>
-        <li>PortSwigger Web Security Academy</li>
-        <li>XSS, SQLi, SSRF and CSRF</li>
-        <li>Authentication & access control</li>
-        <li>API security</li>
-        <li>Network security exercises</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <p><sub>REPOSITORY 02</sub></p>
-      <h3>
-        <a href="https://github.com/Tripathiatharvv/appsec-writeups">AppSec Write-ups ↗</a>
-      </h3>
-      <p>
-        Structured application security investigations,
-        vulnerability analysis and deeper technical write-ups.
-      </p>
-      <p><strong>Coverage</strong></p>
-      <ul>
-        <li>Vulnerability analysis</li>
-        <li>Exploitation methodology</li>
-        <li>Technical breakdowns</li>
-        <li>Root-cause analysis</li>
-        <li>Impact and remediation</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>LEARN → TEST → UNDERSTAND → DOCUMENT</sub>
+<p>
+  <a href="https://github.com/Tripathiatharvv/security-labs">
+    <img src="./assets/repo-security-labs.svg" width="100%" alt="Security Labs repository" />
+  </a>
 </p>
+
+**[security-labs ↗](https://github.com/Tripathiatharvv/security-labs)**
+
+A record of my hands-on cybersecurity learning.
+
+- PortSwigger Web Security Academy labs
+- XSS, SQLi, SSRF and CSRF
+- Authentication &amp; access control
+- API security testing
+- Network security exercises
+- Payloads, screenshots and methodology
+
+<p>
+  <a href="https://github.com/Tripathiatharvv/appsec-writeups">
+    <img src="./assets/repo-appsec-writeups.svg" width="100%" alt="AppSec Write-ups repository" />
+  </a>
+</p>
+
+**[appsec-writeups ↗](https://github.com/Tripathiatharvv/appsec-writeups)**
+
+More structured technical write-ups and application security investigations.
+
+- Vulnerability analysis
+- Exploitation methodology
+- Technical breakdowns
+- Root-cause analysis
+- Impact and remediation
+- Security research documentation
+
+I keep hands-on lab notes and deeper technical write-ups separate so that the learning process and the research itself remain easy to follow.
 
 ---
 
-<h2 align="left">04 &nbsp; / &nbsp; TECHNICAL STACK</h2>
+<h2 align="left">04 &nbsp; / &nbsp; TOOLS &amp; TECHNOLOGIES</h2>
 
-<p><sub>SECURITY & TESTING</sub></p>
+<p><sub>APPLICATION SECURITY &amp; TESTING</sub></p>
 
 <p>
-  <kbd>Burp Suite Community</kbd>
-  <kbd>OWASP ZAP</kbd>
-  <kbd>Nmap</kbd>
-  <kbd>Ncat</kbd>
-  <kbd>Wireshark</kbd>
-  <kbd>tcpdump</kbd>
+  <img src="./assets/tools/burp-suite.svg" width="30" height="30" alt="Burp Suite" /> <code>Burp Suite Community</code> &nbsp;
+  <img src="./assets/tools/owasp-zap.svg" width="30" height="30" alt="OWASP ZAP" /> <code>OWASP ZAP</code> &nbsp;
+  <img src="./assets/tools/nmap.svg" width="30" height="30" alt="Nmap" /> <code>Nmap</code> &nbsp;
+  <img src="./assets/tools/ncat.svg" width="30" height="30" alt="Ncat" /> <code>Ncat</code> &nbsp;
+  <img src="./assets/tools/wireshark.svg" width="30" height="30" alt="Wireshark" /> <code>Wireshark</code> &nbsp;
+  <img src="./assets/tools/tcpdump.svg" width="30" height="30" alt="tcpdump" /> <code>tcpdump</code>
 </p>
 
-<p><sub>SYSTEMS & ENVIRONMENTS</sub></p>
+<p><sub>SYSTEMS &amp; ENVIRONMENTS</sub></p>
 
 <p>
-  <kbd>Linux</kbd>
-  <kbd>Kali Linux</kbd>
-  <kbd>Docker</kbd>
-  <kbd>Metasploit</kbd>
+  <img src="./assets/tools/linux.svg" width="30" height="30" alt="Linux" /> <code>Linux</code> &nbsp;
+  <img src="./assets/tools/kali-linux.svg" width="30" height="30" alt="Kali Linux" /> <code>Kali Linux</code> &nbsp;
+  <img src="./assets/tools/docker.svg" width="30" height="30" alt="Docker" /> <code>Docker</code> &nbsp;
+  <img src="./assets/tools/metasploit.svg" width="30" height="30" alt="Metasploit" /> <code>Metasploit</code>
 </p>
 
 <p><sub>DEVELOPMENT</sub></p>
 
 <p>
-  <kbd>JavaScript</kbd>
-  <kbd>Python</kbd>
-  <kbd>React</kbd>
-  <kbd>Next.js</kbd>
-  <kbd>Supabase</kbd>
-  <kbd>Git</kbd>
+  <img src="./assets/tools/javascript.svg" width="30" height="30" alt="JavaScript" /> <code>JavaScript</code> &nbsp;
+  <img src="./assets/tools/python.svg" width="30" height="30" alt="Python" /> <code>Python</code> &nbsp;
+  <img src="./assets/tools/react.svg" width="30" height="30" alt="React" /> <code>React</code> &nbsp;
+  <img src="./assets/tools/nextjs.svg" width="30" height="30" alt="Next.js" /> <code>Next.js</code> &nbsp;
+  <img src="./assets/tools/supabase.svg" width="30" height="30" alt="Supabase" /> <code>Supabase</code> &nbsp;
+  <img src="./assets/tools/git.svg" width="30" height="30" alt="Git" /> <code>Git</code>
 </p>
 
 ---
 
 <h2 align="left">05 &nbsp; / &nbsp; CERTIFICATIONS</h2>
 
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <p><sub>COMPLETED</sub></p>
-      <strong>Google Cybersecurity Professional Certificate</strong>
-      <br /><br />
-      <strong>Google IT Support Professional Certificate</strong>
-    </td>
-    <td width="35%" valign="top">
-      <p><sub>UPCOMING</sub></p>
-      <strong>Certified Ethical Hacker (CEH)</strong>
-      <br /><br />
-      Preparing for the certification examination.
-    </td>
-  </tr>
-</table>
+<p><sub>COMPLETED</sub></p>
+
+- Google Cybersecurity Professional Certificate
+- Google IT Support Professional Certificate
+
+<p><sub>UPCOMING</sub></p>
+
+- **Certified Ethical Hacker (CEH)** — preparing to appear for the examination.
 
 ---
 
-<h2 align="left">06 &nbsp; / &nbsp; CURRENTLY EXPLORING</h2>
+<h2 align="left">06 &nbsp; / &nbsp; GITHUB ACTIVITY</h2>
+
+<p><sub>PUBLIC REPOSITORY METRICS</sub></p>
+
+<p align="center">
+  <img src="./profile/stats.svg" width="100%" alt="GitHub profile metrics: public repositories, stars, followers and gists" />
+</p>
+
+<p><sub>CONTRIBUTION STREAK</sub></p>
+
+<p align="center">
+  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution streak" />
+</p>
+
+<p><sub>CONTRIBUTION ACTIVITY</sub></p>
+
+<p align="center">
+  <img src="./profile/contribution-snake.svg" width="100%" alt="Animated GitHub contribution activity" />
+</p>
+
+---
+
+<h2 align="left">07 &nbsp; / &nbsp; CURRENTLY LEARNING</h2>
 
 - Advanced web application vulnerabilities through PortSwigger labs.
 - API security and authorization testing.
 - Secure application design and development.
-- Governance, Risk & Compliance fundamentals.
+- Governance, Risk &amp; Compliance fundamentals.
 
 ---
 
-<h2 align="left">07 &nbsp; / &nbsp; REFERENCE MATERIAL</h2>
+<h2 align="left">08 &nbsp; / &nbsp; REFERENCES</h2>
 
-| Resource | Focus |
-|:--|:--|
-| [OWASP Top 10](https://owasp.org/Top10/2025/) | Web application security risks |
-| [OWASP API Security](https://owasp.org/API-Security/) | API vulnerabilities |
-| [PortSwigger Academy](https://portswigger.net/web-security) | Practical web security labs |
-| [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/) | Web security testing methodology |
+- [OWASP Top 10 — 2025](https://owasp.org/Top10/2025/)
+- [OWASP API Security Top 10](https://owasp.org/API-Security/)
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 
 ---
 
-<h2 align="left">08 &nbsp; / &nbsp; CONNECT</h2>
+<h2 align="left">09 &nbsp; / &nbsp; CONNECT</h2>
 
 <p align="center">
-  <a href="https://github.com/Tripathiatharvv">
-    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/atharvtripathi/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" />
-  </a>
+  <a href="https://github.com/Tripathiatharvv">GitHub</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/atharvtripathi/">LinkedIn</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/Tripathiatharvv?tab=repositories">All repositories</a>
 </p>
 
 <p align="center">
-  <sub>LEARNING BY TESTING. IMPROVING BY UNDERSTANDING.</sub>
-  <br />
+  <sub>LEARNING BY TESTING. IMPROVING BY UNDERSTANDING.</sub><br />
   <sub>BUILDING WITH SECURITY IN MIND.</sub>
+</p>
+
+<p align="center">
+  <sub>Security testing documented here is performed in authorized labs, CTFs or environments where permission has been granted.</sub>
 </p>
